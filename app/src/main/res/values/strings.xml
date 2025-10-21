@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Recordatorio de Pagos</string>
+
+    <!-- MainActivity -->
+    <string name="no_servicios">No hay servicios registrados</string>
+    <string name="agregar_servicio">Agregar nuevo servicio</string>
+
+    <!-- FormularioServicioActivity -->
+    <string name="nombre_servicio">Nombre del servicio</string>
+    <string name="monto">Monto (S/.)</string>
+    <string name="fecha_vencimiento">Fecha de Vencimiento</string>
+    <string name="periodicidad">Periodicidad</string>
+    <string name="importancia">Importancia</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="agregar_titulo">Agregar Servicio</string>
+    <string name="editar_titulo">Editar Servicio</string>
+
+    <!-- HistorialActivity -->
+    <string name="historial_titulo">Historial de Pagos</string>
+    <string name="no_historial">No hay pagos registrados en el historial</string>
+
+    <!-- Botones de acción -->
+    <string name="marcar_pagado">Pagado</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- Diálogos -->
+    <string name="confirmar_eliminar">¿Estás seguro de que deseas eliminar este servicio?</string>
+    <string name="confirmar_pago">¿Confirmas el pago de este servicio?</string>
+    <string name="eliminar_titulo">Eliminar Servicio</string>
+    <string name="pago_titulo">Marcar como Pagado</string>
+
+    <!-- Mensajes -->
+    <string name="servicio_eliminado">Servicio eliminado</string>
+    <string name="servicio_agregado">Servicio agregado correctamente</string>
+    <string name="servicio_actualizado">Servicio actualizado correctamente</string>
+    <string name="pago_registrado">Pago registrado correctamente</string>
+
+    <!-- Validaciones -->
+    <string name="nombre_obligatorio">El nombre del servicio es obligatorio</string>
+    <string name="monto_obligatorio">El monto es obligatorio</string>
+    <string name="monto_mayor_cero">El monto debe ser mayor a 0</string>
+    <string name="monto_valido">Ingrese un monto válido</string>
+    <string name="fecha_obligatoria">Debe seleccionar una fecha de vencimiento</string>
+
+    <!-- Periodicidades -->
+    <string name="una_vez">Una vez</string>
+    <string name="mensual">Mensual</string>
+    <string name="bimestral">Bimestral</string>
+    <string name="trimestral">Trimestral</string>
+    <string name="anual">Anual</string>
+
+    <!-- Importancias -->
+    <string name="alta">Alta</string>
+    <string name="media">Media</string>
+    <string name="baja">Baja</string>
+
+    <!-- Menú -->
+    <string name="menu_historial">Historial</string>
+
+    <!-- Notificaciones -->
+    <string name="notificacion_titulo">Recordatorio de Pago</string>
+    <string name="canal_alta">Pagos de Alta Prioridad</string>
+    <string name="canal_media">Pagos de Prioridad Media</string>
+    <string name="canal_baja">Pagos de Baja Prioridad</string>
+</resources>
